@@ -1,6 +1,6 @@
 
 const express = require("express");
-const Contact = require("../../modules/contactModel")
+const Contact = require("../../models/contactModel")
 const asyncHandler = require("express-async-handler");
 
 //@desc Get all contacts
